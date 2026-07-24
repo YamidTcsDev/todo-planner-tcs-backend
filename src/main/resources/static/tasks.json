@@ -1,0 +1,561 @@
+[ {
+  "id" : "b62005fa-5d05-48b3-b33a-fe1da3d2d8df",
+  "nombre" : "Tarea prueba 1",
+  "status" : "iniciada",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "import",
+  "proyecto" : "General",
+  "origen" : "manual",
+  "responsibleId" : "2fa074aa-aac6-4425-98d8-ad4db979d3d5"
+}, {
+  "id" : "d078003a-075a-4f31-a61e-5ea3f48ab8ed",
+  "nombre" : "Tarea prueba 2",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "",
+  "proyecto" : "General",
+  "origen" : "manual",
+  "responsibleId" : "eb224ded-49b7-4e42-9921-e55418b8180a"
+}, {
+  "id" : "32845dcd-dc40-4c8b-8ed0-268fd02991b5",
+  "nombre" : "Crear certificados ACM para ambientes requeridos",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "Fase 1 - Seguridad",
+  "proyecto" : "HCIS",
+  "origen" : "seed-hcis-plan-20260724",
+  "responsibleId" : "2fa074aa-aac6-4425-98d8-ad4db979d3d5"
+}, {
+  "id" : "271649d6-a0da-4d5b-96a0-20125ceda516",
+  "nombre" : "Importar certificados en cuentas AWS",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "Fase 1 - Seguridad",
+  "proyecto" : "HCIS",
+  "origen" : "seed-hcis-plan-20260724",
+  "responsibleId" : "eb224ded-49b7-4e42-9921-e55418b8180a"
+}, {
+  "id" : "c38a7e20-8df3-4c94-883a-e2234c04cf30",
+  "nombre" : "Subir archivos .cer .key o .pfx para firma y despliegue",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "Fase 1 - Seguridad",
+  "proyecto" : "HCIS",
+  "origen" : "seed-hcis-plan-20260724",
+  "responsibleId" : "2fa074aa-aac6-4425-98d8-ad4db979d3d5"
+}, {
+  "id" : "558d589a-4e7e-4508-b970-a767b1f9b5b8",
+  "nombre" : "Validar vulnerabilidades en Fluid y Vultracker",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "Fase 1 - Seguridad",
+  "proyecto" : "HCIS",
+  "origen" : "seed-hcis-plan-20260724",
+  "responsibleId" : "eb224ded-49b7-4e42-9921-e55418b8180a"
+}, {
+  "id" : "a3989371-9be5-4c42-ad5e-970869c07bb6",
+  "nombre" : "Coordinar con Ana Dean la revision de repositorios en Vultracker",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "Fase 1 - Seguridad",
+  "proyecto" : "HCIS",
+  "origen" : "seed-hcis-plan-20260724",
+  "responsibleId" : "2fa074aa-aac6-4425-98d8-ad4db979d3d5"
+}, {
+  "id" : "0f1b7bc5-fca1-45e5-b5d5-80f1c76024c8",
+  "nombre" : "Solicitar revision y cargue de secretos HCIS en AWS DEV y QA",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "Fase 1 - Seguridad",
+  "proyecto" : "HCIS",
+  "origen" : "seed-hcis-plan-20260724",
+  "responsibleId" : "eb224ded-49b7-4e42-9921-e55418b8180a"
+}, {
+  "id" : "61ee60a7-c46c-45fc-82d8-a440e74bb9e4",
+  "nombre" : "Actualizar JasperReports de 6.21.5 a version 7.x",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "Fase 1 - Seguridad",
+  "proyecto" : "HCIS",
+  "origen" : "seed-hcis-plan-20260724",
+  "responsibleId" : "2fa074aa-aac6-4425-98d8-ad4db979d3d5"
+}, {
+  "id" : "f05ecf93-c76b-4ac8-bfe6-25eed2965799",
+  "nombre" : "Ejecutar regresion de reportes PDF XLSX y formatos usados",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "Fase 1 - Seguridad",
+  "proyecto" : "HCIS",
+  "origen" : "seed-hcis-plan-20260724",
+  "responsibleId" : "eb224ded-49b7-4e42-9921-e55418b8180a"
+}, {
+  "id" : "b9423446-0c09-4053-948a-7be605741da9",
+  "nombre" : "Revalidar vulnerabilidades despues de actualizar JasperReports",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "Fase 1 - Seguridad",
+  "proyecto" : "HCIS",
+  "origen" : "seed-hcis-plan-20260724",
+  "responsibleId" : "2fa074aa-aac6-4425-98d8-ad4db979d3d5"
+}, {
+  "id" : "895b2fea-6ba0-4474-9bc8-1c5115c39d44",
+  "nombre" : "Crear pipeline de release de infraestructura para INT y QA",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "Fase 2 - Infraestructura AWS",
+  "proyecto" : "HCIS",
+  "origen" : "seed-hcis-plan-20260724",
+  "responsibleId" : "eb224ded-49b7-4e42-9921-e55418b8180a"
+}, {
+  "id" : "0cfeee4e-3e0d-4bf7-96f6-1272e8b982fe",
+  "nombre" : "Desplegar infraestructura base S3 ECR ECS Fargate ALB",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "Fase 2 - Infraestructura AWS",
+  "proyecto" : "HCIS",
+  "origen" : "seed-hcis-plan-20260724",
+  "responsibleId" : "2fa074aa-aac6-4425-98d8-ad4db979d3d5"
+}, {
+  "id" : "2ca4a3a4-e2b2-4818-8dbf-dd439bb3ba74",
+  "nombre" : "Crear target groups y listeners del ALB",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "Fase 2 - Infraestructura AWS",
+  "proyecto" : "HCIS",
+  "origen" : "seed-hcis-plan-20260724",
+  "responsibleId" : "eb224ded-49b7-4e42-9921-e55418b8180a"
+}, {
+  "id" : "845867b1-a2ab-430a-a24a-8e36ca7bb910",
+  "nombre" : "Importar y asociar certificados al ALB",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "Fase 2 - Infraestructura AWS",
+  "proyecto" : "HCIS",
+  "origen" : "seed-hcis-plan-20260724",
+  "responsibleId" : "2fa074aa-aac6-4425-98d8-ad4db979d3d5"
+}, {
+  "id" : "ac5aeba0-1bea-41d1-9e79-697758f583eb",
+  "nombre" : "Solicitar aperturas de firewall para INT QA y segmentos VPC",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "Fase 2 - Infraestructura AWS",
+  "proyecto" : "HCIS",
+  "origen" : "seed-hcis-plan-20260724",
+  "responsibleId" : "eb224ded-49b7-4e42-9921-e55418b8180a"
+}, {
+  "id" : "2397ccbf-bdb6-4d9a-bcd1-1380cfe8a8aa",
+  "nombre" : "Adecuar backend para lectura de secretos en AWS Secrets Manager",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "Fase 3 - Aplicacion Backend",
+  "proyecto" : "HCIS",
+  "origen" : "seed-hcis-plan-20260724",
+  "responsibleId" : "2fa074aa-aac6-4425-98d8-ad4db979d3d5"
+}, {
+  "id" : "832d19f4-5b91-424c-9956-288e1394dc9f",
+  "nombre" : "Construir imagen Docker del backend",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "Fase 3 - Aplicacion Backend",
+  "proyecto" : "HCIS",
+  "origen" : "seed-hcis-plan-20260724",
+  "responsibleId" : "eb224ded-49b7-4e42-9921-e55418b8180a"
+}, {
+  "id" : "296519f0-c1da-444a-bef7-8999b86f9762",
+  "nombre" : "Implementar autenticacion Azure AD en frontend",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "Fase 3 - Aplicacion Frontend",
+  "proyecto" : "HCIS",
+  "origen" : "seed-hcis-plan-20260724",
+  "responsibleId" : "2fa074aa-aac6-4425-98d8-ad4db979d3d5"
+}, {
+  "id" : "82b89460-0e4b-46d5-ac88-8e00ec96395a",
+  "nombre" : "Construir imagen Docker del frontend",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "Fase 3 - Aplicacion Frontend",
+  "proyecto" : "HCIS",
+  "origen" : "seed-hcis-plan-20260724",
+  "responsibleId" : "eb224ded-49b7-4e42-9921-e55418b8180a"
+}, {
+  "id" : "b9acc932-dc0d-4a29-b65e-ee5970ce07a6",
+  "nombre" : "Crear pipeline de release del backend",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "Fase 4 - CI/CD",
+  "proyecto" : "HCIS",
+  "origen" : "seed-hcis-plan-20260724",
+  "responsibleId" : "2fa074aa-aac6-4425-98d8-ad4db979d3d5"
+}, {
+  "id" : "8b913d9e-3d37-4d25-b6fe-0bd05e050723",
+  "nombre" : "Crear pipeline de release del frontend",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "Fase 4 - CI/CD",
+  "proyecto" : "HCIS",
+  "origen" : "seed-hcis-plan-20260724",
+  "responsibleId" : "eb224ded-49b7-4e42-9921-e55418b8180a"
+}, {
+  "id" : "dcfa9735-cfaa-4cea-b3b8-4e391f9e7c33",
+  "nombre" : "Configurar despliegue automatico hacia ECS",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "Fase 4 - CI/CD",
+  "proyecto" : "HCIS",
+  "origen" : "seed-hcis-plan-20260724",
+  "responsibleId" : "2fa074aa-aac6-4425-98d8-ad4db979d3d5"
+}, {
+  "id" : "3f9e79e1-1907-43d5-a26c-ebd3b421a088",
+  "nombre" : "Publicar imagenes Docker en ECR",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "Fase 4 - CI/CD",
+  "proyecto" : "HCIS",
+  "origen" : "seed-hcis-plan-20260724",
+  "responsibleId" : "eb224ded-49b7-4e42-9921-e55418b8180a"
+}, {
+  "id" : "5cbd8cb1-fc86-4c83-a477-22c120ce0687",
+  "nombre" : "Desplegar backend en ECS",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "Fase 5 - Despliegue y validacion",
+  "proyecto" : "HCIS",
+  "origen" : "seed-hcis-plan-20260724",
+  "responsibleId" : "2fa074aa-aac6-4425-98d8-ad4db979d3d5"
+}, {
+  "id" : "bde6da3d-7a05-4060-83ff-ad1dc08d7128",
+  "nombre" : "Desplegar frontend en ECS",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "Fase 5 - Despliegue y validacion",
+  "proyecto" : "HCIS",
+  "origen" : "seed-hcis-plan-20260724",
+  "responsibleId" : "eb224ded-49b7-4e42-9921-e55418b8180a"
+}, {
+  "id" : "b33b851f-071d-4568-92e3-c2a34a18b88b",
+  "nombre" : "Validar acceso HTTPS por ALB",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "Fase 5 - Despliegue y validacion",
+  "proyecto" : "HCIS",
+  "origen" : "seed-hcis-plan-20260724",
+  "responsibleId" : "2fa074aa-aac6-4425-98d8-ad4db979d3d5"
+}, {
+  "id" : "5132efe0-2d9c-491f-8775-0bb14cf5ec50",
+  "nombre" : "Validar autenticacion Azure AD",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "Fase 5 - Despliegue y validacion",
+  "proyecto" : "HCIS",
+  "origen" : "seed-hcis-plan-20260724",
+  "responsibleId" : "eb224ded-49b7-4e42-9921-e55418b8180a"
+}, {
+  "id" : "8a6ca673-814a-4772-a00f-0916c1feaf47",
+  "nombre" : "Validar lectura de secretos desde AWS",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "Fase 5 - Despliegue y validacion",
+  "proyecto" : "HCIS",
+  "origen" : "seed-hcis-plan-20260724",
+  "responsibleId" : "2fa074aa-aac6-4425-98d8-ad4db979d3d5"
+}, {
+  "id" : "331f17a9-59d6-4c1c-bd4f-c599e5492fc7",
+  "nombre" : "Ejecutar pruebas funcionales en INT",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "Fase 5 - Despliegue y validacion",
+  "proyecto" : "HCIS",
+  "origen" : "seed-hcis-plan-20260724",
+  "responsibleId" : "eb224ded-49b7-4e42-9921-e55418b8180a"
+}, {
+  "id" : "b40cf10e-2af5-4c5f-aef2-126785b1e15d",
+  "nombre" : "Ejecutar pruebas funcionales en QA",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "Fase 5 - Despliegue y validacion",
+  "proyecto" : "HCIS",
+  "origen" : "seed-hcis-plan-20260724",
+  "responsibleId" : "2fa074aa-aac6-4425-98d8-ad4db979d3d5"
+}, {
+  "id" : "f115294d-cb77-4385-a36b-f028094c15fd",
+  "nombre" : "Revisar vulnerabilidades finales y obtener visto bueno de seguridad",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "Fase 5 - Despliegue y validacion",
+  "proyecto" : "HCIS",
+  "origen" : "seed-hcis-plan-20260724",
+  "responsibleId" : "eb224ded-49b7-4e42-9921-e55418b8180a"
+}, {
+  "id" : "57a14997-32f5-4cb0-ae8a-89f54b97ad36",
+  "nombre" : "Prueba HCIS",
+  "status" : "iniciada",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "ok",
+  "proyecto" : "HCIS",
+  "origen" : "frontend-upload",
+  "responsibleId" : "2fa074aa-aac6-4425-98d8-ad4db979d3d5"
+}, {
+  "id" : "39d6a74c-9a80-465f-b2ab-755d16d53500",
+  "nombre" : "Validar CSV BOM",
+  "status" : "bloqueada",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "prueba BOM",
+  "proyecto" : "HCIS",
+  "origen" : "frontend-upload",
+  "responsibleId" : "eb224ded-49b7-4e42-9921-e55418b8180a"
+}, {
+  "id" : "15031f9f-20d9-4e82-bdfe-f18300768ff5",
+  "nombre" : "Importar certificados en cuentas AWS",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "Fase 1 - Seguridad",
+  "proyecto" : "HCIS",
+  "origen" : "seed-hcis-plan-20260724",
+  "responsibleId" : "84cfedd9-cc17-4df5-977f-eda4bd013e23"
+}, {
+  "id" : "efaddc0c-29e9-4daf-aa69-e7e023edac16",
+  "nombre" : "Subir archivos .cer .key o .pfx para firma y despliegue",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "Fase 1 - Seguridad",
+  "proyecto" : "HCIS",
+  "origen" : "seed-hcis-plan-20260724",
+  "responsibleId" : "eb224ded-49b7-4e42-9921-e55418b8180a"
+}, {
+  "id" : "6616cd18-9581-48c9-9769-f0fd0fc30f1a",
+  "nombre" : "Validar vulnerabilidades en Fluid y Vultracker",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "Fase 1 - Seguridad",
+  "proyecto" : "HCIS",
+  "origen" : "seed-hcis-plan-20260724",
+  "responsibleId" : "d725a501-0bda-44a5-afe3-3aea7271ac50"
+}, {
+  "id" : "3e51455d-9415-4119-873b-08b09cb5104a",
+  "nombre" : "Solicitar revision y cargue de secretos HCIS en AWS DEV y QA",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "Fase 1 - Seguridad",
+  "proyecto" : "HCIS",
+  "origen" : "seed-hcis-plan-20260724",
+  "responsibleId" : "84cfedd9-cc17-4df5-977f-eda4bd013e23"
+}, {
+  "id" : "d215c15d-c48e-4d08-87de-6f0978274e99",
+  "nombre" : "Actualizar JasperReports de 6.21.5 a version 7.x",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "Fase 1 - Seguridad",
+  "proyecto" : "HCIS",
+  "origen" : "seed-hcis-plan-20260724",
+  "responsibleId" : "eb224ded-49b7-4e42-9921-e55418b8180a"
+}, {
+  "id" : "71e803ed-bfcc-4bb1-bc24-df22b54fa45e",
+  "nombre" : "Ejecutar regresion de reportes PDF XLSX y formatos usados",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "Fase 1 - Seguridad",
+  "proyecto" : "HCIS",
+  "origen" : "seed-hcis-plan-20260724",
+  "responsibleId" : "d725a501-0bda-44a5-afe3-3aea7271ac50"
+}, {
+  "id" : "25456d5f-ed35-4760-b6e8-9c1fed1badcc",
+  "nombre" : "Crear pipeline de release de infraestructura para INT y QA",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "Fase 2 - Infraestructura AWS",
+  "proyecto" : "HCIS",
+  "origen" : "seed-hcis-plan-20260724",
+  "responsibleId" : "84cfedd9-cc17-4df5-977f-eda4bd013e23"
+}, {
+  "id" : "9aff4b44-b588-4458-bd9c-9f7b986b6423",
+  "nombre" : "Desplegar infraestructura base S3 ECR ECS Fargate ALB",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "Fase 2 - Infraestructura AWS",
+  "proyecto" : "HCIS",
+  "origen" : "seed-hcis-plan-20260724",
+  "responsibleId" : "eb224ded-49b7-4e42-9921-e55418b8180a"
+}, {
+  "id" : "5b3f6643-a5ed-43af-952c-ad62f04bc0f7",
+  "nombre" : "Crear target groups y listeners del ALB",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "Fase 2 - Infraestructura AWS",
+  "proyecto" : "HCIS",
+  "origen" : "seed-hcis-plan-20260724",
+  "responsibleId" : "d725a501-0bda-44a5-afe3-3aea7271ac50"
+}, {
+  "id" : "a298ee35-9669-49b0-aafa-428ddd6b5496",
+  "nombre" : "Solicitar aperturas de firewall para INT QA y segmentos VPC",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "Fase 2 - Infraestructura AWS",
+  "proyecto" : "HCIS",
+  "origen" : "seed-hcis-plan-20260724",
+  "responsibleId" : "84cfedd9-cc17-4df5-977f-eda4bd013e23"
+}, {
+  "id" : "6587f122-b124-475b-a915-5db5e9206c5b",
+  "nombre" : "Adecuar backend para lectura de secretos en AWS Secrets Manager",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "Fase 3 - Aplicacion Backend",
+  "proyecto" : "HCIS",
+  "origen" : "seed-hcis-plan-20260724",
+  "responsibleId" : "eb224ded-49b7-4e42-9921-e55418b8180a"
+}, {
+  "id" : "e26a7b7e-0e30-4182-afdb-9e0ba546f816",
+  "nombre" : "Construir imagen Docker del backend",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "Fase 3 - Aplicacion Backend",
+  "proyecto" : "HCIS",
+  "origen" : "seed-hcis-plan-20260724",
+  "responsibleId" : "d725a501-0bda-44a5-afe3-3aea7271ac50"
+}, {
+  "id" : "a6459988-d571-4bda-b97c-342d5b534978",
+  "nombre" : "Construir imagen Docker del frontend",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "Fase 3 - Aplicacion Frontend",
+  "proyecto" : "HCIS",
+  "origen" : "seed-hcis-plan-20260724",
+  "responsibleId" : "84cfedd9-cc17-4df5-977f-eda4bd013e23"
+}, {
+  "id" : "aaedf325-9422-4535-9d40-c6176a8089f7",
+  "nombre" : "Crear pipeline de release del backend",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "Fase 4 - CI/CD",
+  "proyecto" : "HCIS",
+  "origen" : "seed-hcis-plan-20260724",
+  "responsibleId" : "eb224ded-49b7-4e42-9921-e55418b8180a"
+}, {
+  "id" : "a5e3d5d7-955c-4cba-9d01-e9a146ff4a7f",
+  "nombre" : "Crear pipeline de release del frontend",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "Fase 4 - CI/CD",
+  "proyecto" : "HCIS",
+  "origen" : "seed-hcis-plan-20260724",
+  "responsibleId" : "d725a501-0bda-44a5-afe3-3aea7271ac50"
+}, {
+  "id" : "b7bafae4-bab3-46a9-942a-38a464ce21b2",
+  "nombre" : "Publicar imagenes Docker en ECR",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "Fase 4 - CI/CD",
+  "proyecto" : "HCIS",
+  "origen" : "seed-hcis-plan-20260724",
+  "responsibleId" : "84cfedd9-cc17-4df5-977f-eda4bd013e23"
+}, {
+  "id" : "0ca9c7fe-a2d4-49a6-892b-1d8cfc52f333",
+  "nombre" : "Desplegar backend en ECS",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "Fase 5 - Despliegue y validacion",
+  "proyecto" : "HCIS",
+  "origen" : "seed-hcis-plan-20260724",
+  "responsibleId" : "eb224ded-49b7-4e42-9921-e55418b8180a"
+}, {
+  "id" : "672c9ab2-3cf5-43aa-9a7a-e33c54ef5dfa",
+  "nombre" : "Desplegar frontend en ECS",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "Fase 5 - Despliegue y validacion",
+  "proyecto" : "HCIS",
+  "origen" : "seed-hcis-plan-20260724",
+  "responsibleId" : "d725a501-0bda-44a5-afe3-3aea7271ac50"
+}, {
+  "id" : "a1bba613-2bfe-47c1-bee7-14a4d2f3033a",
+  "nombre" : "Validar autenticacion Azure AD",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "Fase 5 - Despliegue y validacion",
+  "proyecto" : "HCIS",
+  "origen" : "seed-hcis-plan-20260724",
+  "responsibleId" : "84cfedd9-cc17-4df5-977f-eda4bd013e23"
+}, {
+  "id" : "0272b2e4-9f21-4365-ae3c-65750c493690",
+  "nombre" : "Validar lectura de secretos desde AWS",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "Fase 5 - Despliegue y validacion",
+  "proyecto" : "HCIS",
+  "origen" : "seed-hcis-plan-20260724",
+  "responsibleId" : "eb224ded-49b7-4e42-9921-e55418b8180a"
+}, {
+  "id" : "1f7553fb-d8e4-46ef-828b-8769fb0cc895",
+  "nombre" : "Ejecutar pruebas funcionales en INT",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "Fase 5 - Despliegue y validacion",
+  "proyecto" : "HCIS",
+  "origen" : "seed-hcis-plan-20260724",
+  "responsibleId" : "d725a501-0bda-44a5-afe3-3aea7271ac50"
+}, {
+  "id" : "ab5a5929-2889-436a-a3f0-5c526d889e43",
+  "nombre" : "Revisar vulnerabilidades finales y obtener visto bueno de seguridad",
+  "status" : "por iniciar",
+  "fechaInicio" : "2026-07-24",
+  "fechaFin" : "",
+  "observaciones" : "Fase 5 - Despliegue y validacion",
+  "proyecto" : "HCIS",
+  "origen" : "seed-hcis-plan-20260724",
+  "responsibleId" : "84cfedd9-cc17-4df5-977f-eda4bd013e23"
+} ]

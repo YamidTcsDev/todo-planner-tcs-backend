@@ -1,0 +1,11 @@
+[ {
+  "id" : "2fa074aa-aac6-4425-98d8-ad4db979d3d5",
+  "nombreCompleto" : "Jaime Betancur",
+  "correoContacto" : "jaime.betancur@banistmo.com",
+  "telefono" : "301241821"
+}, {
+  "id" : "eb224ded-49b7-4e42-9921-e55418b8180a",
+  "nombreCompleto" : "Yamid Cueto",
+  "correoContacto" : "yamid.cueto@banistmo.com",
+  "telefono" : "3002792493"
+} ]

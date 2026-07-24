@@ -1,0 +1,272 @@
+[
+  {
+    "nombre": "Crear certificados ACM para ambientes requeridos",
+    "status": "por iniciar",
+    "fechaInicio": "2026-07-24",
+    "fechaFin": "",
+    "observaciones": "Fase 1 - Seguridad",
+    "proyecto": "HCIS",
+    "origen": "seed-hcis-plan-20260724"
+  },
+  {
+    "nombre": "Importar certificados en cuentas AWS",
+    "status": "por iniciar",
+    "fechaInicio": "2026-07-24",
+    "fechaFin": "",
+    "observaciones": "Fase 1 - Seguridad",
+    "proyecto": "HCIS",
+    "origen": "seed-hcis-plan-20260724"
+  },
+  {
+    "nombre": "Subir archivos .cer .key o .pfx para firma y despliegue",
+    "status": "por iniciar",
+    "fechaInicio": "2026-07-24",
+    "fechaFin": "",
+    "observaciones": "Fase 1 - Seguridad",
+    "proyecto": "HCIS",
+    "origen": "seed-hcis-plan-20260724"
+  },
+  {
+    "nombre": "Validar vulnerabilidades en Fluid y Vultracker",
+    "status": "por iniciar",
+    "fechaInicio": "2026-07-24",
+    "fechaFin": "",
+    "observaciones": "Fase 1 - Seguridad",
+    "proyecto": "HCIS",
+    "origen": "seed-hcis-plan-20260724"
+  },
+  {
+    "nombre": "Coordinar con Ana Dean la revision de repositorios en Vultracker",
+    "status": "por iniciar",
+    "fechaInicio": "2026-07-24",
+    "fechaFin": "",
+    "observaciones": "Fase 1 - Seguridad",
+    "proyecto": "HCIS",
+    "origen": "seed-hcis-plan-20260724"
+  },
+  {
+    "nombre": "Solicitar revision y cargue de secretos HCIS en AWS DEV y QA",
+    "status": "por iniciar",
+    "fechaInicio": "2026-07-24",
+    "fechaFin": "",
+    "observaciones": "Fase 1 - Seguridad",
+    "proyecto": "HCIS",
+    "origen": "seed-hcis-plan-20260724"
+  },
+  {
+    "nombre": "Actualizar JasperReports de 6.21.5 a version 7.x",
+    "status": "por iniciar",
+    "fechaInicio": "2026-07-24",
+    "fechaFin": "",
+    "observaciones": "Fase 1 - Seguridad",
+    "proyecto": "HCIS",
+    "origen": "seed-hcis-plan-20260724"
+  },
+  {
+    "nombre": "Ejecutar regresion de reportes PDF XLSX y formatos usados",
+    "status": "por iniciar",
+    "fechaInicio": "2026-07-24",
+    "fechaFin": "",
+    "observaciones": "Fase 1 - Seguridad",
+    "proyecto": "HCIS",
+    "origen": "seed-hcis-plan-20260724"
+  },
+  {
+    "nombre": "Revalidar vulnerabilidades despues de actualizar JasperReports",
+    "status": "por iniciar",
+    "fechaInicio": "2026-07-24",
+    "fechaFin": "",
+    "observaciones": "Fase 1 - Seguridad",
+    "proyecto": "HCIS",
+    "origen": "seed-hcis-plan-20260724"
+  },
+  {
+    "nombre": "Crear pipeline de release de infraestructura para INT y QA",
+    "status": "por iniciar",
+    "fechaInicio": "2026-07-24",
+    "fechaFin": "",
+    "observaciones": "Fase 2 - Infraestructura AWS",
+    "proyecto": "HCIS",
+    "origen": "seed-hcis-plan-20260724"
+  },
+  {
+    "nombre": "Desplegar infraestructura base S3 ECR ECS Fargate ALB",
+    "status": "por iniciar",
+    "fechaInicio": "2026-07-24",
+    "fechaFin": "",
+    "observaciones": "Fase 2 - Infraestructura AWS",
+    "proyecto": "HCIS",
+    "origen": "seed-hcis-plan-20260724"
+  },
+  {
+    "nombre": "Crear target groups y listeners del ALB",
+    "status": "por iniciar",
+    "fechaInicio": "2026-07-24",
+    "fechaFin": "",
+    "observaciones": "Fase 2 - Infraestructura AWS",
+    "proyecto": "HCIS",
+    "origen": "seed-hcis-plan-20260724"
+  },
+  {
+    "nombre": "Importar y asociar certificados al ALB",
+    "status": "por iniciar",
+    "fechaInicio": "2026-07-24",
+    "fechaFin": "",
+    "observaciones": "Fase 2 - Infraestructura AWS",
+    "proyecto": "HCIS",
+    "origen": "seed-hcis-plan-20260724"
+  },
+  {
+    "nombre": "Solicitar aperturas de firewall para INT QA y segmentos VPC",
+    "status": "por iniciar",
+    "fechaInicio": "2026-07-24",
+    "fechaFin": "",
+    "observaciones": "Fase 2 - Infraestructura AWS",
+    "proyecto": "HCIS",
+    "origen": "seed-hcis-plan-20260724"
+  },
+  {
+    "nombre": "Adecuar backend para lectura de secretos en AWS Secrets Manager",
+    "status": "por iniciar",
+    "fechaInicio": "2026-07-24",
+    "fechaFin": "",
+    "observaciones": "Fase 3 - Aplicacion Backend",
+    "proyecto": "HCIS",
+    "origen": "seed-hcis-plan-20260724"
+  },
+  {
+    "nombre": "Construir imagen Docker del backend",
+    "status": "por iniciar",
+    "fechaInicio": "2026-07-24",
+    "fechaFin": "",
+    "observaciones": "Fase 3 - Aplicacion Backend",
+    "proyecto": "HCIS",
+    "origen": "seed-hcis-plan-20260724"
+  },
+  {
+    "nombre": "Implementar autenticacion Azure AD en frontend",
+    "status": "por iniciar",
+    "fechaInicio": "2026-07-24",
+    "fechaFin": "",
+    "observaciones": "Fase 3 - Aplicacion Frontend",
+    "proyecto": "HCIS",
+    "origen": "seed-hcis-plan-20260724"
+  },
+  {
+    "nombre": "Construir imagen Docker del frontend",
+    "status": "por iniciar",
+    "fechaInicio": "2026-07-24",
+    "fechaFin": "",
+    "observaciones": "Fase 3 - Aplicacion Frontend",
+    "proyecto": "HCIS",
+    "origen": "seed-hcis-plan-20260724"
+  },
+  {
+    "nombre": "Crear pipeline de release del backend",
+    "status": "por iniciar",
+    "fechaInicio": "2026-07-24",
+    "fechaFin": "",
+    "observaciones": "Fase 4 - CI/CD",
+    "proyecto": "HCIS",
+    "origen": "seed-hcis-plan-20260724"
+  },
+  {
+    "nombre": "Crear pipeline de release del frontend",
+    "status": "por iniciar",
+    "fechaInicio": "2026-07-24",
+    "fechaFin": "",
+    "observaciones": "Fase 4 - CI/CD",
+    "proyecto": "HCIS",
+    "origen": "seed-hcis-plan-20260724"
+  },
+  {
+    "nombre": "Configurar despliegue automatico hacia ECS",
+    "status": "por iniciar",
+    "fechaInicio": "2026-07-24",
+    "fechaFin": "",
+    "observaciones": "Fase 4 - CI/CD",
+    "proyecto": "HCIS",
+    "origen": "seed-hcis-plan-20260724"
+  },
+  {
+    "nombre": "Publicar imagenes Docker en ECR",
+    "status": "por iniciar",
+    "fechaInicio": "2026-07-24",
+    "fechaFin": "",
+    "observaciones": "Fase 4 - CI/CD",
+    "proyecto": "HCIS",
+    "origen": "seed-hcis-plan-20260724"
+  },
+  {
+    "nombre": "Desplegar backend en ECS",
+    "status": "por iniciar",
+    "fechaInicio": "2026-07-24",
+    "fechaFin": "",
+    "observaciones": "Fase 5 - Despliegue y validacion",
+    "proyecto": "HCIS",
+    "origen": "seed-hcis-plan-20260724"
+  },
+  {
+    "nombre": "Desplegar frontend en ECS",
+    "status": "por iniciar",
+    "fechaInicio": "2026-07-24",
+    "fechaFin": "",
+    "observaciones": "Fase 5 - Despliegue y validacion",
+    "proyecto": "HCIS",
+    "origen": "seed-hcis-plan-20260724"
+  },
+  {
+    "nombre": "Validar acceso HTTPS por ALB",
+    "status": "por iniciar",
+    "fechaInicio": "2026-07-24",
+    "fechaFin": "",
+    "observaciones": "Fase 5 - Despliegue y validacion",
+    "proyecto": "HCIS",
+    "origen": "seed-hcis-plan-20260724"
+  },
+  {
+    "nombre": "Validar autenticacion Azure AD",
+    "status": "por iniciar",
+    "fechaInicio": "2026-07-24",
+    "fechaFin": "",
+    "observaciones": "Fase 5 - Despliegue y validacion",
+    "proyecto": "HCIS",
+    "origen": "seed-hcis-plan-20260724"
+  },
+  {
+    "nombre": "Validar lectura de secretos desde AWS",
+    "status": "por iniciar",
+    "fechaInicio": "2026-07-24",
+    "fechaFin": "",
+    "observaciones": "Fase 5 - Despliegue y validacion",
+    "proyecto": "HCIS",
+    "origen": "seed-hcis-plan-20260724"
+  },
+  {
+    "nombre": "Ejecutar pruebas funcionales en INT",
+    "status": "por iniciar",
+    "fechaInicio": "2026-07-24",
+    "fechaFin": "",
+    "observaciones": "Fase 5 - Despliegue y validacion",
+    "proyecto": "HCIS",
+    "origen": "seed-hcis-plan-20260724"
+  },
+  {
+    "nombre": "Ejecutar pruebas funcionales en QA",
+    "status": "por iniciar",
+    "fechaInicio": "2026-07-24",
+    "fechaFin": "",
+    "observaciones": "Fase 5 - Despliegue y validacion",
+    "proyecto": "HCIS",
+    "origen": "seed-hcis-plan-20260724"
+  },
+  {
+    "nombre": "Revisar vulnerabilidades finales y obtener visto bueno de seguridad",
+    "status": "por iniciar",
+    "fechaInicio": "2026-07-24",
+    "fechaFin": "",
+    "observaciones": "Fase 5 - Despliegue y validacion",
+    "proyecto": "HCIS",
+    "origen": "seed-hcis-plan-20260724"
+  }
+]
