@@ -1,30 +1,10 @@
 [ {
-  "id" : "b62005fa-5d05-48b3-b33a-fe1da3d2d8df",
-  "nombre" : "Tarea prueba 1",
-  "status" : "iniciada",
-  "fechaInicio" : "2026-07-24",
-  "fechaFin" : "",
-  "observaciones" : "import",
-  "proyecto" : "General",
-  "origen" : "manual",
-  "responsibleId" : "2fa074aa-aac6-4425-98d8-ad4db979d3d5"
-}, {
-  "id" : "d078003a-075a-4f31-a61e-5ea3f48ab8ed",
-  "nombre" : "Tarea prueba 2",
-  "status" : "por iniciar",
-  "fechaInicio" : "2026-07-24",
-  "fechaFin" : "",
-  "observaciones" : "",
-  "proyecto" : "General",
-  "origen" : "manual",
-  "responsibleId" : "eb224ded-49b7-4e42-9921-e55418b8180a"
-}, {
   "id" : "32845dcd-dc40-4c8b-8ed0-268fd02991b5",
   "nombre" : "Crear certificados ACM para ambientes requeridos",
   "status" : "por iniciar",
   "fechaInicio" : "2026-07-24",
   "fechaFin" : "",
-  "observaciones" : "Fase 1 - Seguridad",
+  "observaciones" : "Fase 1 - Seguridad\nDoc pipeline para la creación de archivos tipo csr: https://dev.azure.com/banistmo/VP%20Servicios%20Corporativos/_wiki/wikis/VP-Servicios-Corporativos.wiki/39527/Windows",
   "proyecto" : "HCIS",
   "origen" : "seed-hcis-plan-20260724",
   "responsibleId" : "2fa074aa-aac6-4425-98d8-ad4db979d3d5"
@@ -547,7 +527,7 @@
   "observaciones" : "Fase 5 - Despliegue y validacion",
   "proyecto" : "HCIS",
   "origen" : "seed-hcis-plan-20260724",
-  "responsibleId" : "d725a501-0bda-44a5-afe3-3aea7271ac50"
+  "responsibleId" : "eb224ded-49b7-4e42-9921-e55418b8180a"
 }, {
   "id" : "ab5a5929-2889-436a-a3f0-5c526d889e43",
   "nombre" : "Revisar vulnerabilidades finales y obtener visto bueno de seguridad",
@@ -557,5 +537,5 @@
   "observaciones" : "Fase 5 - Despliegue y validacion",
   "proyecto" : "HCIS",
   "origen" : "seed-hcis-plan-20260724",
-  "responsibleId" : "84cfedd9-cc17-4df5-977f-eda4bd013e23"
+  "responsibleId" : "eb224ded-49b7-4e42-9921-e55418b8180a"
 } ]
